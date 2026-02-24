@@ -5,5 +5,6 @@ int main()
 {
     printf("Hello world!\n");
     scanf("%d");
+    puts("saisir l'entier");
     return 0;
 }
